@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Interactive Day7 architecture case study with synthetic data">
+  <title>Day7 Platform — Architecture Case Study</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><a class="brand" href="#">D7<span>LAB</span></a><span class="demo">DEMO · SYNTHETIC DATA</span></header>
+  <main>
+    <section class="hero"><div><p class="eyebrow">ARCHITECTURE CASE STUDY</p><h1>Operational complexity,<br><em>made explicit.</em></h1><p>A runnable illustration of bounded contexts, validated state transitions and an append-only audit timeline.</p></div><aside><span>Private system</span><strong>Not included</strong><p>This public edition contains newly written logic and fictional records only.</p></aside></section>
+    <section class="contexts"><div class="section-title"><span>01</span><h2>Bounded contexts</h2></div><div id="contexts" class="context-grid"></div></section>
+    <section class="workspace">
+      <div class="section-title"><span>02</span><h2>Lifecycle simulator</h2></div>
+      <div class="process-head"><div><small id="process-id"></small><h3 id="customer"></h3></div><b id="version"></b></div>
+      <div class="metrics"><div><small>Current state</small><strong id="current-state"></strong></div><div><small>Completion</small><strong id="completion"></strong></div><div><small>Domain events</small><strong id="event-count"></strong></div></div>
+      <div id="state-track" class="state-track"></div>
+      <div class="actions"><button id="advance"></button><button id="reset" class="ghost">Reset demo</button></div>
+    </section>
+    <section class="timeline"><div class="section-title"><span>03</span><h2>Audit timeline</h2></div><ol id="events"></ol></section>
+  </main>
+  <footer><p>Public demonstration. May contain limitations or errors.</p><a href="mailto:xavidsilva@gmail.com">Request private-repository access</a></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
